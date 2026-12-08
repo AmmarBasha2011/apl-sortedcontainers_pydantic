@@ -1,0 +1,20 @@
+{
+  "name": "sortedcontainers_pydantic",
+  "package": "sortedcontainers-pydantic",
+  "version": "1.0.0",
+  "title": "مكتبة sortedcontainers_pydantic — مكتبة sortedcontainers_pydantic للغة APL للغة APL",
+  "description": "مكتبة sortedcontainers_pydantic للغة APL. كلمات عربية للغة APL تلف حزمة sortedcontainers_pydantic.",
+  "entry": "sortedcontainers_pydantic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sortedcontainers-pydantic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sortedcontainers_pydantic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sortedcontainers_pydantic"
+}
